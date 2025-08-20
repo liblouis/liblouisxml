@@ -46,7 +46,7 @@ lbx_version ()
 }
 
 static void
-liblouisxmlErrors (void *ctx ATTRIBUTE_UNUSED, const char *msg, ...)
+liblouisxmlErrors (void *ctx, const char *msg, ...)
 {
   va_list args;
   char buffer[MAXNAMELEN];
